@@ -1,0 +1,149 @@
+/* Global body styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  color: #333;
+}
+
+/* Main container */
+.container {
+  width: 90%;
+  max-width: 700px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Header */
+.container h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4a4a4a;
+  letter-spacing: 1px;
+  animation: slideDown 0.8s ease-out;
+}
+
+/* Note Form */
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.note-form input,
+.note-form textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.note-form input:focus,
+.note-form textarea:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.3);
+}
+
+.note-form button {
+  padding: 12px;
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.note-form button:hover {
+  background: #5752d3;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(87, 82, 211, 0.4);
+}
+
+/* Note List grid */
+.note-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* Individual Note Card */
+.note-card {
+  background: #fefefe;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.note-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.note-card p {
+  margin: 0;
+  color: #555;
+  word-wrap: break-word;
+}
+
+/* Buttons inside notes */
+.note-card button {
+  position: absolute;
+  top: 10px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Delete button */
+.note-card .delete-btn {
+  right: 10px;
+  background: #ff6b6b;
+  color: white;
+}
+
+.note-card .delete-btn:hover {
+  background: #e55a5a;
+  transform: scale(1.1);
+}
+
+/* Update button */
+.note-card .update-btn {
+  right: 80px;
+  background: #4ecdc4;
+  color: white;
+}
+
+.note-card .update-btn:hover {
+  background: #3ab9a8;
+  transform: scale(1.1);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
